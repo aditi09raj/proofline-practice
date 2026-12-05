@@ -1,4 +1,4 @@
-
+# Calculate the total price for multiple items.
 def calculate_total(price, quantity):
     total = price * quantity
     return total
